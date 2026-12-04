@@ -1,4 +1,6 @@
 # first_run last_run conf_file
+7000 7017 analyzer_hyps_common_run07000.conf
+7018 7028 analyzer_hyps_common_run07018.conf
 7029 7040 analyzer_hyps_common_run07029.conf
 7041 7055 analyzer_hyps_common_run07041.conf
 7056 7067 analyzer_hyps_common_run07056.conf
