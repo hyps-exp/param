@@ -23,7 +23,7 @@ DeTOF 0.3 4
 TimeTOF 7 25
 
 ## RF (please check SP-8 filling pattern and/or time interval of RF1st)
-BunchInterval 23.6 # A-mode
+BunchInterval	23.6
 
 Bunchpol2 0 0 0
 
